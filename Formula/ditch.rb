@@ -5,28 +5,28 @@
 class Ditch < Formula
   desc "Delete regenerable build output from development projects."
   homepage "https://github.com/baoulo/ditch"
-  version "0.2.0"
+  version "0.3.0"
   license "MIT OR Apache-2.0"
 
   on_macos do
     on_arm do
       url "https://github.com/baoulo/ditch/releases/download/v#{version}/ditch-v#{version}-macos-aarch64.tar.gz"
-      sha256 "fac228cadc5cb9880ddaeb444babfcc979271f1404a9b35c00b05435ccc646aa"
+      sha256 "e6bcf7580347f1c2a3ae7abc297ff63b838b05e5a63e56f6538495d6151be938"
     end
     on_intel do
       url "https://github.com/baoulo/ditch/releases/download/v#{version}/ditch-v#{version}-macos-x86_64.tar.gz"
-      sha256 "ef4554a1c2ddbf4c200c09ae503007c6af73518705ca2623b071214cb9d4daf8"
+      sha256 "c2b2e762bb71a1ee678d217a092e2c2ec9d2e3397bc4877295cc5f376f41db6e"
     end
   end
 
   on_linux do
     on_arm do
       url "https://github.com/baoulo/ditch/releases/download/v#{version}/ditch-v#{version}-linux-aarch64.tar.gz"
-      sha256 "6d93121e24f3202bb14f4806067e9f71d4125512ed51500ad6ee83346ed395dc"
+      sha256 "646943bc7fd731cf81757dce3dd19e560822f384a6150fd9fcdfab8c5bd8a3cb"
     end
     on_intel do
       url "https://github.com/baoulo/ditch/releases/download/v#{version}/ditch-v#{version}-linux-x86_64.tar.gz"
-      sha256 "5b5dd3b8c1924f2801728a0000024a8dfd29b047f4041efa22ddd5b5257c342a"
+      sha256 "80672ef65fa4848954a7589ceecf6ca5cbf2326d5e0012477d3760aed4325490"
     end
   end
 
